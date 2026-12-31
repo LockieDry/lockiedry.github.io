@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8335HHN9A4.io.github.lockiedry.stickywicket"],
+        "components": [
+          { "/": "/off-the-middle/*", "?": { "league": "?*" }, "comment": "Invitations to a league in Sticky Wicket" }
+        ]
+      }
+    ]
+  }
+}
